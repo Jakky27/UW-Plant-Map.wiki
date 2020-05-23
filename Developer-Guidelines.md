@@ -1,4 +1,4 @@
-All the source code is stored in this repo. You can clone this repo locally to test the code. For security reasons, we do not push our database's information to the repo. You can however use your own SQL database when testing.
+All the source code is stored in this repo. You can clone this repo `git@github.com:Jakky27/UW-Plant-Map.git` locally to test the code. For security reasons, we do not push our database's information to the repo. You can however use your own SQL database when testing.
 
 ## Reporting a bug
 
